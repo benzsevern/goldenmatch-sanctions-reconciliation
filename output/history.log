@@ -1,0 +1,206 @@
+Parsing 67 snapshots...
+  2014-03-29  sdn_20140329212703.xml                   entries=5,819
+  2014-07-18  sdn_20140718213737.xml                   entries=5,704
+  2014-10-08  sdn_20141008021342.xml                   entries=5,818
+  2014-11-06  sdn_20141106062436.xml                   entries=5,819
+  2014-12-07  sdn_20141207030506.xml                   entries=5,841
+  2015-01-06  sdn_20150106133708.xml                   entries=5,876
+  2015-02-12  sdn_20150212043300.xml                   entries=5,876
+  2015-03-16  sdn_20150316071336.xml                   entries=5,915
+  2015-03-27  sdn_20150327073934.xml                   entries=5,883
+  2015-04-06  sdn_20150406233550.xml                   entries=5,886
+  2015-04-08  sdn_20150408040032.xml                   entries=5,885
+  2015-05-01  sdn_20150501182935.xml                   entries=5,887
+  2015-06-01  sdn_20150601044917.xml                   entries=5,901
+  2015-07-03  sdn_20150703160056.xml                   entries=5,835
+  2015-08-04  sdn_20150804190105.xml                   entries=5,886
+  2015-09-05  sdn_20150905185727.xml                   entries=5,836
+  2015-10-17  sdn_20151017062355.xml                   entries=5,912
+  2015-11-17  sdn_20151117024453.xml                   entries=5,884
+  2016-04-02  sdn_20160402160049.xml                   entries=5,266
+  2016-04-09  sdn_20160409052247.xml                   entries=5,257
+  2016-12-09  sdn_20161209220634.xml                   entries=5,406
+  2017-02-07  sdn_20170207020431.xml                   entries=5,519
+  2017-05-04  sdn_20170504183038.xml                   entries=5,799
+  2017-05-18  sdn_20170518212357.xml                   entries=5,803
+  2018-04-05  sdn_20180405024545.xml                   entries=6,256
+  2019-08-05  sdn_20190805152545.xml                   entries=7,737
+  [warn] sdn_20190823210532.xml: only 0 entries, skipping
+  [warn] sdn_20191023035246.xml: only 0 entries, skipping
+  2020-04-22  sdn_20200422193822.xml                   entries=8,197
+  2020-07-08  sdn_20200708134909.xml                   entries=8,279
+  2020-09-11  sdn_20200911153416.xml                   entries=8,318
+  [warn] sdn_20200924123140.xml: only 0 entries, skipping
+  2020-10-17  sdn_20201017121910.xml                   entries=8,443
+  [warn] sdn_20201119075316.xml: only 0 entries, skipping
+  [warn] sdn_20201120072403.xml: only 0 entries, skipping
+  2020-11-24  sdn_20201124111853.xml                   entries=8,594
+  [warn] sdn_20201126065251.xml: only 0 entries, skipping
+  [warn] sdn_20201201185622.xml: only 0 entries, skipping
+  [warn] sdn_20201202050822.xml: only 0 entries, skipping
+  [warn] sdn_20201203105833.xml: only 0 entries, skipping
+  [warn] sdn_20201214062540.xml: only 0 entries, skipping
+  [warn] sdn_20210111084501.xml: only 0 entries, skipping
+  [warn] sdn_20210208133741.xml: only 0 entries, skipping
+  2021-02-22  sdn_20210222140421.xml                   entries=8,805
+  2021-03-18  sdn_20210318005111.xml                   entries=8,832
+  [warn] sdn_20210514075128.xml: only 0 entries, skipping
+  2021-05-18  sdn_20210518220237.xml                   entries=8,874
+  2021-06-07  sdn_20210607130047.xml                   entries=8,945
+  2021-07-15  sdn_20210715070030.xml                   entries=8,995
+  [warn] sdn_20210731032159.xml: only 0 entries, skipping
+  2021-10-08  sdn_20211008075306.xml                   entries=9,122
+  2022-01-12  sdn_20220112022655.xml                   entries=9,015
+  [warn] sdn_20220124182005.xml: only 0 entries, skipping
+  2022-02-26  sdn_20220226011209.xml                   entries=9,218
+  2022-03-02  sdn_20220302200009.xml                   entries=9,226
+  2022-08-06  sdn_20220806012023.xml                   entries=10,489
+  2022-08-08  sdn_20220808155600.xml                   entries=10,490
+  2022-08-27  sdn_20220827230917.xml                   entries=10,478
+  [warn] sdn_20220904135915.xml: only 0 entries, skipping
+  2022-10-28  sdn_20221028205206.xml                   entries=10,960
+  2023-02-11  sdn_20230211200353.xml                   entries=11,583
+  [warn] sdn_20230226081812.xml: only 0 entries, skipping
+  [warn] sdn_20230306204346.xml: only 0 entries, skipping
+  [warn] sdn_20230506030348.xml: only 0 entries, skipping
+  2023-06-23  sdn_20230623105856.xml                   entries=12,635
+  [warn] sdn_20240203132505.xml: only 0 entries, skipping
+  [warn] sdn_20240329031903.xml: only 0 entries, skipping
+
+================================================================
+COMPUTING FIRST-LISTING DATES
+================================================================
+  distinct UIDs ever seen: 15,438
+
+================================================================
+OFAC SDN SIZE OVER TIME
+================================================================
+  Snapshot date     UIDs    delta
+  2014-03-29       5,819   +5,819
+  2014-07-18       5,704     -115
+  2014-10-08       5,818     +114
+  2014-11-06       5,819       +1
+  2014-12-07       5,841      +22
+  2015-01-06       5,876      +35
+  2015-02-12       5,876       +0
+  2015-03-16       5,915      +39
+  2015-03-27       5,883      -32
+  2015-04-06       5,886       +3
+  2015-04-08       5,885       -1
+  2015-05-01       5,887       +2
+  2015-06-01       5,901      +14
+  2015-07-03       5,835      -66
+  2015-08-04       5,886      +51
+  2015-09-05       5,836      -50
+  2015-10-17       5,912      +76
+  2015-11-17       5,884      -28
+  2016-04-02       5,266     -618
+  2016-04-09       5,257       -9
+  2016-12-09       5,406     +149
+  2017-02-07       5,519     +113
+  2017-05-04       5,799     +280
+  2017-05-18       5,803       +4
+  2018-04-05       6,256     +453
+  2019-08-05       7,737   +1,481
+  2020-04-22       8,197     +460
+  2020-07-08       8,279      +82
+  2020-09-11       8,318      +39
+  2020-10-17       8,443     +125
+  2020-11-24       8,594     +151
+  2021-02-22       8,805     +211
+  2021-03-18       8,832      +27
+  2021-05-18       8,874      +42
+  2021-06-07       8,945      +71
+  2021-07-15       8,995      +50
+  2021-10-08       9,122     +127
+  2022-01-12       9,015     -107
+  2022-02-26       9,218     +203
+  2022-03-02       9,226       +8
+  2022-08-06      10,489   +1,263
+  2022-08-08      10,490       +1
+  2022-08-27      10,478      -12
+  2022-10-28      10,960     +482
+  2023-02-11      11,583     +623
+  2023-06-23      12,635   +1,052
+
+================================================================
+NEW DESIGNATIONS PER YEAR (earliest seen in our snapshot window)
+================================================================
+  2014   6,247  ###############################
+  2015     403  ##
+  2016     549  ##
+  2017     497  ##
+  2018     728  ###
+  2019   1,289  ######
+  2020   1,016  #####
+  2021     669  ###
+  2022   2,253  ###########
+  2023   1,787  ########
+
+================================================================
+DELISTED ENTITIES (ever on SDN but not in latest snapshot 2023-06-23)
+================================================================
+  delisted UIDs: 2,803
+  share of all-time SDN: 18.2%
+
+================================================================
+NEW DESIGNATIONS BY PROGRAM (2020-latest)
+================================================================
+  RUSSIA-EO14024                 2,588
+  SDGT                             609
+  GLOMAG                           517
+  IFSR                             223
+  IRAN-EO13846                     215
+  NPWMD                            156
+  CYBER2                           149
+  ILLICIT-DRUGS-EO14059            139
+  IRAN-HR                          129
+  BURMA-EO14014                    122
+  SYRIA                            108
+  BELARUS-EO14038                  106
+  IRAN-EO13876                      98
+  ELECTION-EO13848                  90
+  SDNTK                             88
+  VENEZUELA-EO13884                 67
+  VENEZUELA-EO13850                 63
+  IRGC                              61
+  UKRAINE-EO13662                   59
+  NICARAGUA                         50
+  BELARUS                           48
+  UKRAINE-EO13661                   45
+  IRAN-EO13871                      44
+  HK-EO13936                        42
+  SYRIA-EO13894                     35
+
+================================================================
+FIRST-SEEN DATE FOR FAMOUS ENTITIES
+(searches by name substring in the latest snapshot)
+================================================================
+  [Putin]
+    2020-10-17  RANA INTELLIGENCE COMPUTING COMPANY                          progs=IRAN-HR
+    2021-05-18  FEDERAL STATE AUTONOMOUS SCIENTIFIC ESTABLISHMENT SCIENTIFIC progs=RUSSIA-EO14024
+    2022-02-26  PUTIN, Vladimir Vladimirovich                                progs=RUSSIA-EO14024
+  [Wagner]
+    2018-04-05  PRIVATE MILITARY COMPANY 'WAGNER'                            progs=CAR,TCO,UKRAINE-EO13660
+  [Lukashenk]
+    2014-03-29  LUKASHENKA, Alyaksandr Ryhorovich                            progs=BELARUS
+    2014-03-29  LUKASHENKA, Viktar Aliaksandravich                           progs=BELARUS
+    2022-01-12  LUKASHENKA, Dzmitry Aliaksandravich                          progs=BELARUS
+    2022-08-06  LUKASHENKA, Halina Radzivonawna                              progs=BELARUS
+  [Lazarus]
+    2020-04-22  LAZARUS GROUP                                                progs=DPRK3
+  [Hezbollah]
+    2019-08-05  ANSAR-E HEZBOLLAH                                            progs=IRAN-HR
+  [Kim Jong]
+    no matches
+  [IRGC]
+    2014-03-29  ISLAMIC REVOLUTIONARY GUARD CORPS (IRGC)-QODS FORCE          progs=IFSR,SDGT,SYRIA
+    2019-08-05  IRGC GROUND FORCES                                           progs=FTO,IRGC
+    2019-08-05  IRGC NAVY                                                    progs=FTO,IRGC
+  [Hydra Market]
+    2022-08-06  HYDRA MARKET                                                 progs=CYBER2
+  [Tornado Cash]
+    2022-08-08  TORNADO CASH                                                 progs=CYBER2 [DELISTED]
+    2023-02-11  TORNADO CASH                                                 progs=CYBER2,DPRK3
+
+Wrote D:\show_case\sanctions-reconciliation-demo\output\history_report.json

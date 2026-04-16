@@ -1,0 +1,308 @@
+Loading records...
+  canonical sanctioned entities: 72,326
+
+================================================================
+PER-LIST COVERAGE
+================================================================
+  US Trade CSL                  23,641  ( 32.7% of universe)
+  Ukraine NSDC                  22,458  ( 31.1% of universe)
+  US OFAC SDN                   19,467  ( 26.9% of universe)
+  Taiwan SHTC                   10,016  ( 13.8% of universe)
+  UK FCDO                        6,670  (  9.2% of universe)
+  Switzerland SECO               6,527  (  9.0% of universe)
+  Iraq AML                       6,268  (  8.7% of universe)
+  France Trésor                  5,950  (  8.2% of universe)
+  Belgium FOD                    5,938  (  8.2% of universe)
+  Monaco Freezes                 5,912  (  8.2% of universe)
+  EU Financial Sanctions         5,782  (  8.0% of universe)
+  Canada SEMA                    5,417  (  7.5% of universe)
+  Pakistan Proscribed            4,277  (  5.9% of universe)
+  EU Travel Bans                 3,829  (  5.3% of universe)
+  Australia DFAT                 3,715  (  5.1% of universe)
+  EU Journal                     3,129  (  4.3% of universe)
+  Japan MOF                      2,808  (  3.9% of universe)
+  Israel MoD Crypto              2,512  (  3.5% of universe)
+  EU ESMA SARIS                  2,340  (  3.2% of universe)
+  Turkey FCIB                    2,287  (  3.2% of universe)
+  Russia MFA counter-sanctions   2,163  (  3.0% of universe)
+  New Zealand Russia             1,852  (  2.6% of universe)
+  EU Sanctions Map               1,345  (  1.9% of universe)
+  Kyrgyz FIU                     1,174  (  1.6% of universe)
+  UN Security Council              999  (  1.4% of universe)
+  South Africa FIC                 994  (  1.4% of universe)
+  Ukraine SFMS                     988  (  1.4% of universe)
+  Israel MoD Terrorists            912  (  1.3% of universe)
+  Qatar NCTC                       837  (  1.2% of universe)
+  Japan METI EUL                   824  (  1.1% of universe)
+  US DDTC Debarred                 749  (  1.0% of universe)
+  Moldova Terror                   707  (  1.0% of universe)
+  Argentina REPET                  680  (  0.9% of universe)
+  Japan METI Russia                619  (  0.9% of universe)
+  Bulgaria Omnio                   573  (  0.8% of universe)
+  US Cuba Sanctions                567  (  0.8% of universe)
+  Poland MSWIA                     559  (  0.8% of universe)
+  Indonesia DTTOT                  533  (  0.7% of universe)
+  US Kleptocracy HR Visa           528  (  0.7% of universe)
+  Poland Finanse                   483  (  0.7% of universe)
+  US OFAC Consolidated             441  (  0.6% of universe)
+  Estonia Intl Sanctions           433  (  0.6% of universe)
+  US BIS Denied                    432  (  0.6% of universe)
+  Iran Sanctions                   405  (  0.6% of universe)
+  Thailand Designated              373  (  0.5% of universe)
+  US Special Legislation           320  (  0.4% of universe)
+  UAE Local Terrorists             316  (  0.4% of universe)
+  Lithuania Magnitsky              282  (  0.4% of universe)
+  Israel WMD                       272  (  0.4% of universe)
+  China Sanctions                  256  (  0.4% of universe)
+  Romania ONPCSB                   254  (  0.4% of universe)
+  US NK Joint Ventures             229  (  0.3% of universe)
+  Latvia FIU                       184  (  0.3% of universe)
+  Canada Named Research Orgs       172  (  0.2% of universe)
+  US DHS UFLPA                     144  (  0.2% of universe)
+  US DoD Chinese MilCorps          140  (  0.2% of universe)
+  India MHA Banned                 123  (  0.2% of universe)
+  Netherlands Terrorism            119  (  0.2% of universe)
+  US State FTOs                    109  (  0.2% of universe)
+  Philippines AMLC                  96  (  0.1% of universe)
+  Canada Listed Terrorists          87  (  0.1% of universe)
+  Malaysia MOHA                     79  (  0.1% of universe)
+  US CBP Forced Labor               70  (  0.1% of universe)
+  Nepal MHA                         66  (  0.1% of universe)
+  UN 1718 Vessels                   61  (  0.1% of universe)
+  Nigeria NIGSAC                    60  (  0.1% of universe)
+  Austria NBTer                     59  (  0.1% of universe)
+  Jordan Sanctions                  56  (  0.1% of universe)
+  US State Terrorist Exclusion      55  (  0.1% of universe)
+  Latvia Magnitsky                  49  (  0.1% of universe)
+  Czech Terrorists                  48  (  0.1% of universe)
+  Singapore Terrorists              40  (  0.1% of universe)
+  Azerbaijan FIU                    36  (  0.0% of universe)
+  Georgia OT                        33  (  0.0% of universe)
+  US FinCEN Special Measures        31  (  0.0% of universe)
+  Australia Terrorist Orgs          29  (  0.0% of universe)
+  New Zealand Terrorists            23  (  0.0% of universe)
+  Czech National                    23  (  0.0% of universe)
+  Lithuania FIU                     23  (  0.0% of universe)
+  Kenya FRC                         13  (  0.0% of universe)
+  UK HMT Invest Bans                11  (  0.0% of universe)
+  Canada FACFOA                      8  (  0.0% of universe)
+  Serbia APML                        7  (  0.0% of universe)
+  Palestine Local                    5  (  0.0% of universe)
+  Ireland Unlawful Orgs              2  (  0.0% of universe)
+
+================================================================
+HOW MANY LISTS DOES A TYPICAL SANCTIONED ENTITY APPEAR ON?
+================================================================
+  on  1 list(s):  46,219  ( 63.9%)
+  on  2 list(s):  10,483  ( 14.5%)
+  on  3 list(s):   5,608  (  7.8%)
+  on  4 list(s):   1,956  (  2.7%)
+  on  5 list(s):   1,045  (  1.4%)
+  on  6 list(s):   1,022  (  1.4%)
+  on  7 list(s):   1,089  (  1.5%)
+  on  8 list(s):     799  (  1.1%)
+  on  9 list(s):     573  (  0.8%)
+  on 10 list(s):     618  (  0.9%)
+  on 11 list(s):     467  (  0.6%)
+  on 12 list(s):     262  (  0.4%)
+  on 13 list(s):     387  (  0.5%)
+  on 14 list(s):     376  (  0.5%)
+  on 15 list(s):     533  (  0.7%)
+  on 16 list(s):     108  (  0.1%)
+  on 17 list(s):      50  (  0.1%)
+  on 18 list(s):      72  (  0.1%)
+  on 19 list(s):     120  (  0.2%)
+  on 20 list(s):      71  (  0.1%)
+  on 21 list(s):     134  (  0.2%)
+  on 22 list(s):     175  (  0.2%)
+  on 23 list(s):     113  (  0.2%)
+  on 24 list(s):      27  (  0.0%)
+  on 25 list(s):       8  (  0.0%)
+  on 26 list(s):       3  (  0.0%)
+  on 27 list(s):       3  (  0.0%)
+  on 28 list(s):       2  (  0.0%)
+  on 29 list(s):       2  (  0.0%)
+  on 32 list(s):       1  (  0.0%)
+
+  ENTITIES ON ONLY ONE LIST: 46,219 (63.9%)
+  ENTITIES ON TWO OR MORE:   26,107 (36.1%)
+
+================================================================
+PAIRWISE OVERLAP MATRIX (top 8 lists)
+================================================================
+                      US Trade   Ukraine N  US OFAC S  Taiwan SH    UK FCDO  Switzerla   Iraq AML  France Tr
+  US Trade CSL             23,641      4,695     18,677      9,224      3,635      3,731         37      3,178
+  Ukraine NSDC              4,695     22,458      4,300      2,570      2,693      3,567          1      3,186
+  US OFAC SDN              18,677      4,300     19,467      8,202      3,593      3,488         37      3,129
+  Taiwan SHTC               9,224      2,570      8,202     10,016      2,178      2,493         39      2,165
+  UK FCDO                   3,635      2,693      3,593      2,178      6,670      4,012         15      3,700
+  Switzerland SECO          3,731      3,567      3,488      2,493      4,012      6,527         16      5,038
+  Iraq AML                     37          1         37         39         15         16      6,268         16
+  France Trésor             3,178      3,186      3,129      2,165      3,700      5,038         16      5,950
+
+One-way coverage — if a screening tool only uses LIST A, what
+fraction of LIST B's entities go undetected?
+
+  only US OFAC SDN              -> misses  2,701 /  5,782 ( 46.7%) of EU Financial Sanctions
+  only US OFAC SDN              -> misses  3,077 /  6,670 ( 46.1%) of UK FCDO
+  only US OFAC SDN              -> misses    183 /    999 ( 18.3%) of UN Security Council
+  only EU Financial Sanctions   -> misses 16,386 / 19,467 ( 84.2%) of US OFAC SDN
+  only UK FCDO                  -> misses 15,874 / 19,467 ( 81.5%) of US OFAC SDN
+  only UN Security Council      -> misses 18,651 / 19,467 ( 95.8%) of US OFAC SDN
+
+================================================================
+UNIQUE ENTITIES — on exactly ONE sanctions list
+================================================================
+  Ukraine NSDC                  15,495 unique ( 69.0% of its own list)
+  Iraq AML                       6,212 unique ( 99.1% of its own list)
+  Pakistan Proscribed            4,267 unique ( 99.8% of its own list)
+  Israel MoD Crypto              2,508 unique ( 99.8% of its own list)
+  EU ESMA SARIS                  2,316 unique ( 99.0% of its own list)
+  US Trade CSL                   2,250 unique (  9.5% of its own list)
+  Russia MFA counter-sanctions   2,090 unique ( 96.6% of its own list)
+  Turkey FCIB                    1,445 unique ( 63.2% of its own list)
+  Kyrgyz FIU                     1,133 unique ( 96.5% of its own list)
+  UK FCDO                        1,029 unique ( 15.4% of its own list)
+  US OFAC SDN                      790 unique (  4.1% of its own list)
+  Canada SEMA                      718 unique ( 13.3% of its own list)
+  US Cuba Sanctions                562 unique ( 99.1% of its own list)
+  Taiwan SHTC                      505 unique (  5.0% of its own list)
+  Poland MSWIA                     461 unique ( 82.5% of its own list)
+  Thailand Designated              373 unique (100.0% of its own list)
+  US Kleptocracy HR Visa           364 unique ( 68.9% of its own list)
+  Iran Sanctions                   341 unique ( 84.2% of its own list)
+  Israel MoD Terrorists            292 unique ( 32.0% of its own list)
+  China Sanctions                  232 unique ( 90.6% of its own list)
+  US NK Joint Ventures             228 unique ( 99.6% of its own list)
+  UAE Local Terrorists             198 unique ( 62.7% of its own list)
+  US Special Legislation           183 unique ( 57.2% of its own list)
+  Bulgaria Omnio                   182 unique ( 31.8% of its own list)
+  Belgium FOD                      164 unique (  2.8% of its own list)
+  Romania ONPCSB                   145 unique ( 57.1% of its own list)
+  Japan METI EUL                   129 unique ( 15.7% of its own list)
+  US DHS UFLPA                     124 unique ( 86.1% of its own list)
+  Latvia FIU                       116 unique ( 63.0% of its own list)
+  Netherlands Terrorism            116 unique ( 97.5% of its own list)
+  Argentina REPET                  114 unique ( 16.8% of its own list)
+  Estonia Intl Sanctions            96 unique ( 22.2% of its own list)
+  Canada Named Research Orgs        94 unique ( 54.7% of its own list)
+  India MHA Banned                  93 unique ( 75.6% of its own list)
+  Philippines AMLC                  90 unique ( 93.8% of its own list)
+  US DoD Chinese MilCorps           73 unique ( 52.1% of its own list)
+  Switzerland SECO                  60 unique (  0.9% of its own list)
+  US CBP Forced Labor               58 unique ( 82.9% of its own list)
+  Nigeria NIGSAC                    52 unique ( 86.7% of its own list)
+  Indonesia DTTOT                   49 unique (  9.2% of its own list)
+  Jordan Sanctions                  46 unique ( 82.1% of its own list)
+  Malaysia MOHA                     41 unique ( 51.9% of its own list)
+  Japan MOF                         39 unique (  1.4% of its own list)
+  Georgia OT                        33 unique (100.0% of its own list)
+  Singapore Terrorists              32 unique ( 80.0% of its own list)
+  Azerbaijan FIU                    31 unique ( 86.1% of its own list)
+  US FinCEN Special Measures        29 unique ( 93.5% of its own list)
+  Australia DFAT                    29 unique (  0.8% of its own list)
+  Lithuania Magnitsky               28 unique (  9.9% of its own list)
+  France Trésor                     23 unique (  0.4% of its own list)
+  EU Journal                        19 unique (  0.6% of its own list)
+  US State Terrorist Exclusion      14 unique ( 25.5% of its own list)
+  Qatar NCTC                        12 unique (  1.4% of its own list)
+  Kenya FRC                         12 unique ( 92.3% of its own list)
+  Lithuania FIU                     11 unique ( 47.8% of its own list)
+  Canada Listed Terrorists          11 unique ( 12.6% of its own list)
+  New Zealand Russia                10 unique (  0.5% of its own list)
+  Japan METI Russia                  7 unique (  1.1% of its own list)
+  Serbia APML                        7 unique (100.0% of its own list)
+  Czech National                     6 unique ( 26.1% of its own list)
+  Canada FACFOA                      6 unique ( 75.0% of its own list)
+  Palestine Local                    4 unique ( 80.0% of its own list)
+  Nepal MHA                          3 unique (  4.5% of its own list)
+  US State FTOs                      3 unique (  2.8% of its own list)
+  Monaco Freezes                     3 unique (  0.1% of its own list)
+  Ukraine SFMS                       3 unique (  0.3% of its own list)
+  Moldova Terror                     2 unique (  0.3% of its own list)
+  New Zealand Terrorists             2 unique (  8.7% of its own list)
+  EU Sanctions Map                   2 unique (  0.1% of its own list)
+  US DDTC Debarred                   1 unique (  0.1% of its own list)
+  Austria NBTer                      1 unique (  1.7% of its own list)
+  Ireland Unlawful Orgs              1 unique ( 50.0% of its own list)
+  US BIS Denied                      1 unique (  0.2% of its own list)
+
+================================================================
+MOST HEAVILY-LISTED ENTITIES (on the most sanctions lists)
+================================================================
+  [32 lists] Organization     AL QA'IDA                                         
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO ...
+  [29 lists] Organization     AL QAIDA IN THE LAND OF THE ISLAMIC MAGHREB       
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO ...
+  [29 lists] Organization     Abu Sayyaf Group                                  
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO ...
+  [28 lists] Organization     Lashkar-E-Tayyiba                                 
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO ...
+  [28 lists] Organization     AL-QAIDA IN IRAQ                                  
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO ...
+  [27 lists] Organization     Jaish-I-Mohammed                                  
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO ...
+  [27 lists] Organization     HARAKAT-UL JIHAD ISLAMI                           
+    Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [27 lists] Organization     AL-QA'IDA IN THE ARABIAN PENINSULA                
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions ...
+  [26 lists] Organization     ISLAMIC STATE IN IRAQ AND THE LEVANT - KHORASAN (I
+    Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [26 lists] Organization     EASTERN TURKISTAN ISLAMIC MOVEMENT                
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [26 lists] Organization     Islamic State In Iraq And the Levant In South-East
+    Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [25 lists] Organization     Asbat Al-Ansar                                    
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions ...
+  [25 lists] Organization     ISLAMIC JIHAD GROUP                               
+    Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Switzerland SECO, EU Financial Sanctions, France Trésor, UK FCDO ...
+  [25 lists] Organization     ANSAR AL-ISLAM                                    
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions ...
+  [25 lists] Organization     Islamic Movement of Uzbekistan                    
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions ...
+  [25 lists] Organization     JEMAAH ISLAMIYAH                                  
+    Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Bulgaria Omnio, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [25 lists] Organization     Boko Haram                                        
+    Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [25 lists] Organization     ISIS-West Africa                                  
+    Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor ...
+  [25 lists] Person           Aris Sumarsono                                    
+    Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Switzerland SECO, EU Financial Sanctions, EU Journal, EU Travel Bans ...
+  [24 lists] Person           Abu Rusdan                                        
+    Argentina REPET, Australia DFAT, Belgium FOD, Bulgaria Omnio, Switzerland SECO, EU Financial Sanctions, EU Travel Bans, France Trésor ...
+
+================================================================
+SCHEMA BREAKDOWN BY LIST (top 8)
+================================================================
+  US Trade CSL                 Organization=9,156  Person=7,914  LegalEntity=3,796  Vessel=1,459
+  Ukraine NSDC                 Person=13,187  Organization=8,216  Company=1,055
+  US OFAC SDN                  Organization=8,835  Person=7,384  Vessel=1,459  CryptoWallet=787
+  Taiwan SHTC                  Organization=4,581  Person=3,473  LegalEntity=1,308  Company=654
+  UK FCDO                      Person=3,853  Organization=1,663  Vessel=632  Company=522
+  Switzerland SECO             Person=3,721  Organization=1,144  Company=969  Vessel=633
+  Iraq AML                     Person=6,201  LegalEntity=39  Organization=28
+  France Trésor                Person=4,387  Organization=1,064  Company=438  Vessel=39
+
+================================================================
+FAMOUS CASE LOOKUP
+================================================================
+  [Vladimir Putin] 'Vladimir Vladimirovich Putin' -> on 14 lists:
+    Australia DFAT, Belgium FOD, Canada SEMA, Switzerland SECO, EU Financial Sanctions, France Trésor, UK FCDO, Japan MOF, Monaco Freezes, New Zealand Russia
+  [Kim Jong Un] query='Kim Jong' -> NO MATCH
+  [Aleksandr Lukashenko] 'Viktor Aliaksandravich Lukashenko' -> on 16 lists:
+    Australia DFAT, Belgium FOD, Canada SEMA, Switzerland SECO, Estonia Intl Sanctions, EU Financial Sanctions, EU Travel Bans, France Trésor, UK FCDO, Japan MOF
+  [Wagner Group] 'PMC Wagner' -> on 16 lists:
+    Australia DFAT, Belgium FOD, Canada SEMA, Switzerland SECO, EU Financial Sanctions, EU Journal, France Trésor, UK FCDO, Japan METI Russia, Japan MOF
+  [Lazarus Group] 'Lazarus Group' -> on 5 lists:
+    Australia DFAT, Japan MOF, Taiwan SHTC, US OFAC SDN, US Trade CSL
+  [Hezbollah] 'Ansar-e Hezbollah' -> on 2 lists:
+    US OFAC SDN, US Trade CSL
+  [Islamic State] 'Islamic State In Iraq And the Levant In South-East Asia (ISIL-SEA, ISIL-South East Asia)' -> on 26 lists:
+    Argentina REPET, Australia DFAT, Australia Terrorist Orgs, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor, UK FCDO, Indonesia DTTOT
+  [Taliban] 'Tehrik-e Taliban Pakistan' -> on 24 lists:
+    UAE Local Terrorists, Argentina REPET, Australia DFAT, Belgium FOD, Canada Listed Terrorists, Switzerland SECO, EU Financial Sanctions, France Trésor, UK FCDO, Indonesia DTTOT
+
+Writing report.json...
+  wrote D:\show_case\sanctions-reconciliation-demo\output\report.json
+  wrote D:\show_case\sanctions-reconciliation-demo\output\famous_cases.json
+  wrote D:\show_case\sanctions-reconciliation-demo\output\top_listed.json

@@ -1,0 +1,192 @@
+{
+  "sanctioned_wallets_total": 1455,
+  "public_attribution_universe": 12586827,
+  "sanctioned_with_any_overlap": 50,
+  "sanctioned_with_non_sanctions_attribution": 50,
+  "prior_external_attribution_share_pct": 3.44,
+  "per_list_overlap": {
+    "fr_tresor_gels_avoir": {
+      "sanctioned": 6,
+      "attributed": 0,
+      "pct": 0.0
+    },
+    "il_mod_crypto": {
+      "sanctioned": 685,
+      "attributed": 0,
+      "pct": 0.0
+    },
+    "jp_mof_sanctions": {
+      "sanctioned": 26,
+      "attributed": 0,
+      "pct": 0.0
+    },
+    "us_ofac_sdn": {
+      "sanctioned": 772,
+      "attributed": 0,
+      "pct": 0.0
+    }
+  },
+  "prior_attribution_labels": {
+    "source:etherscan-labels": 49,
+    "label:etherscan:etherscan:blocked": 15,
+    "exchange_tags:exchange:OKX": 7,
+    "exchange_tags:label:otc_desk": 7,
+    "exchange_tags:label:hot_wallet": 7,
+    "exchange_tags:exchange:Coinbase": 7,
+    "exchange_tags:label:customer_main": 4,
+    "exchange_tags:exchange:KuCoin": 4,
+    "exchange_tags:exchange:Bybit": 3,
+    "exchange_tags:label:withdrawal": 3,
+    "exchange_tags:exchange:Binance": 2,
+    "label:sourcify:chain_1": 2,
+    "source:sourcify": 2,
+    "exchange_tags:label:cold_storage": 2,
+    "exchange_tags:label:deposit": 1,
+    "exchange_tags:exchange:Kraken": 1,
+    "label:etherscan:etherscan:tornado-cash": 1,
+    "entity_name:Tornado.Cash: Team 1 Vesting": 1,
+    "entity_name:Ronin Bridge Exploiter": 1
+  },
+  "samples": [
+    {
+      "address": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xc2a3829F459B3Edd87791c74cD45402BA0a20Be3",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xFb3eFf152ea55D1BfA04Dbdd509A80fD7b72cdEB",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x3AD9dB589d201A710Ed237c829c7860Ba86510Fc",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x48549a34ae37b12f6a30566245176994e17c6b4a",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xe7aa314c77f4233c18c6cc84384a9247c0cf367b",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xf4377edA661e04B6DDA78969796Ed31658D602D4",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xEFE301d259F525cA1ba74A7977b80D5b060B3ccA",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x9Be599d7867f5E1a2D7Ec6dB9710dF2b98A15573",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x6f1ca141a28907f78ebaa64fb83a9088b02a8352",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    },
+    {
+      "address": "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+      "labels": [],
+      "lists": [
+        "us_ofac_sdn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Large downloaded datasets — fetched by fetch_public_data.py
+data/public/
+
+# Wayback Machine OFAC snapshots — regenerable via fetch_wayback_ofac.py
+data/wayback/
+
+# Derived parquet (regenerable from extract_records.py)
+data/records.parquet
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,138 @@
+Querying CDX for OFAC SDN history: http://web.archive.org/cdx/search/cdx?url=www.treasury.gov/ofac/downloads/sdn.xml&output=json&filter=statuscode:200&collapse=digest&from=2014&to=2026
+  67 distinct-digest snapshots since 2014
+  [1/67] [get ] sdn_20140329212703.xml
+         -> 7.0 MB
+  [2/67] [get ] sdn_20140718213737.xml
+         -> 6.9 MB
+  [3/67] [get ] sdn_20141008021342.xml
+         -> 7.1 MB
+  [4/67] [get ] sdn_20141106062436.xml
+         -> 7.1 MB
+  [5/67] [get ] sdn_20141207030506.xml
+         -> 7.1 MB
+  [6/67] [get ] sdn_20150106133708.xml
+         -> 7.2 MB
+  [7/67] [get ] sdn_20150212043300.xml
+         -> 7.1 MB
+  [8/67] [get ] sdn_20150316071336.xml
+         -> 7.2 MB
+  [9/67] [get ] sdn_20150327073934.xml
+         -> 7.2 MB
+  [10/67] [get ] sdn_20150406233550.xml
+         -> 7.2 MB
+  [11/67] [get ] sdn_20150408040032.xml
+         -> 7.2 MB
+  [12/67] [get ] sdn_20150501182935.xml
+         -> 7.2 MB
+  [13/67] [get ] sdn_20150601044917.xml
+         -> 7.2 MB
+  [14/67] [get ] sdn_20150703160056.xml
+         -> 7.2 MB
+  [15/67] [get ] sdn_20150804190105.xml
+         -> 7.2 MB
+  [16/67] [get ] sdn_20150905185727.xml
+         -> 7.2 MB
+  [17/67] [get ] sdn_20151017062355.xml
+         -> 7.3 MB
+  [18/67] [get ] sdn_20151117024453.xml
+         -> 7.3 MB
+  [19/67] [get ] sdn_20160402160049.xml
+         -> 6.7 MB
+  [20/67] [get ] sdn_20160409052247.xml
+         -> 6.7 MB
+  [21/67] [get ] sdn_20161209220634.xml
+         -> 6.9 MB
+  [22/67] [get ] sdn_20170207020431.xml
+         -> 7.1 MB
+  [23/67] [get ] sdn_20170504183038.xml
+         -> 7.3 MB
+  [24/67] [get ] sdn_20170518212357.xml
+         -> 7.3 MB
+  [25/67] [get ] sdn_20180405024545.xml
+         -> 8.0 MB
+  [26/67] [get ] sdn_20190805152545.xml
+         -> 9.8 MB
+  [27/67] [get ] sdn_20190823210532.xml
+         -> 1.0 MB
+  [28/67] [get ] sdn_20191023035246.xml
+         -> 1.0 MB
+  [29/67] [get ] sdn_20200422193822.xml
+         -> 10.5 MB
+  [30/67] [get ] sdn_20200708134909.xml
+         -> 10.7 MB
+  [31/67] [get ] sdn_20200911153416.xml
+         -> 10.8 MB
+  [32/67] [get ] sdn_20200924123140.xml
+         -> 1.0 MB
+  [33/67] [get ] sdn_20201017121910.xml
+         -> 11.0 MB
+  [34/67] [get ] sdn_20201119075316.xml
+         -> 1.0 MB
+  [35/67] [get ] sdn_20201120072403.xml
+         -> 1.0 MB
+  [36/67] [get ] sdn_20201124111853.xml
+         -> 11.3 MB
+  [37/67] [get ] sdn_20201126065251.xml
+         -> 1.0 MB
+  [38/67] [get ] sdn_20201201185622.xml
+         -> 1.0 MB
+  [39/67] [get ] sdn_20201202050822.xml
+         -> 1.0 MB
+  [40/67] [get ] sdn_20201203105833.xml
+         -> 1.0 MB
+  [41/67] [get ] sdn_20201214062540.xml
+         -> 1.0 MB
+  [42/67] [get ] sdn_20210111084501.xml
+         -> 1.0 MB
+  [43/67] [get ] sdn_20210208133741.xml
+         -> 1.0 MB
+  [44/67] [get ] sdn_20210222140421.xml
+         -> 11.6 MB
+  [45/67] [get ] sdn_20210318005111.xml
+         -> 11.7 MB
+  [46/67] [get ] sdn_20210514075128.xml
+         -> 1.0 MB
+  [47/67] [get ] sdn_20210518220237.xml
+         -> 11.8 MB
+  [48/67] [get ] sdn_20210607130047.xml
+         -> 11.9 MB
+  [49/67] [get ] sdn_20210715070030.xml
+         -> 11.9 MB
+  [50/67] [get ] sdn_20210731032159.xml
+         -> 1.0 MB
+  [51/67] [get ] sdn_20211008075306.xml
+         -> 12.2 MB
+  [52/67] [get ] sdn_20220112022655.xml
+         -> 12.1 MB
+  [53/67] [get ] sdn_20220124182005.xml
+         -> 1.0 MB
+  [54/67] [get ] sdn_20220226011209.xml
+         -> 12.5 MB
+  [55/67] [get ] sdn_20220302200009.xml
+         -> 12.5 MB
+  [56/67] [get ] sdn_20220806012023.xml
+         -> 14.3 MB
+  [57/67] [get ] sdn_20220808155600.xml
+         -> 14.3 MB
+  [58/67] [get ] sdn_20220827230917.xml
+         -> 14.3 MB
+  [59/67] [get ] sdn_20220904135915.xml
+         -> 1.3 MB
+  [60/67] [get ] sdn_20221028205206.xml
+         -> 15.0 MB
+  [61/67] [get ] sdn_20230211200353.xml
+         -> 15.8 MB
+  [62/67] [get ] sdn_20230226081812.xml
+         -> 1.4 MB
+  [63/67] [get ] sdn_20230306204346.xml
+         -> 1.4 MB
+  [64/67] [get ] sdn_20230506030348.xml
+         -> 1.5 MB
+  [65/67] [get ] sdn_20230623105856.xml
+         -> 17.3 MB
+  [66/67] [get ] sdn_20240203132505.xml
+         -> 1.7 MB
+  [67/67] [get ] sdn_20240329031903.xml
+         -> 1.8 MB
+
+All fetched. Snapshots in D:\show_case\sanctions-reconciliation-demo\data\wayback\ofac_sdn

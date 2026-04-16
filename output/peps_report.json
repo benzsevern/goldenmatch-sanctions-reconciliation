@@ -1,0 +1,379 @@
+{
+  "sanctioned_persons_total": 40076,
+  "sanctioned_persons_in_peps": 3419,
+  "sanctioned_peps_share_pct": 8.53,
+  "leading_indicator_datasets": {
+    "wd_categories": 3269,
+    "wd_peps": 2441,
+    "ann_pep_positions": 2301,
+    "everypolitician": 933,
+    "us_congress": 168,
+    "us_cia_world_leaders": 115,
+    "ge_declarations": 23,
+    "eu_meps": 15,
+    "un_ga_protocol": 14,
+    "ve_asamblea_nacional": 13,
+    "cn_peoples_congress_wikipedia": 12,
+    "de_bundestag": 10,
+    "us_plural_legislators": 9,
+    "fr_assemblee": 6,
+    "de_abgeordnetenwatch": 6,
+    "cu_inventario_legislatura": 6,
+    "us_plum_book": 3,
+    "fr_maires": 3,
+    "fr_senat": 2,
+    "il_knesset_members": 2,
+    "ca_commons": 2,
+    "za_pmg_legislators": 1,
+    "co_funcion_publica": 1,
+    "it_senate": 1,
+    "gr_parliament": 1,
+    "lt_seimas": 1,
+    "id_regional_2018": 1,
+    "mx_deputies": 1,
+    "lt_pep_declarations": 1,
+    "at_meine_abgeordneten": 1
+  },
+  "per_list_pep_coverage": {
+    "ua_nsdc_sanctions": {
+      "persons": 13187,
+      "pep_flagged": 2155,
+      "pct": 16.34
+    },
+    "us_trade_csl": {
+      "persons": 7914,
+      "pep_flagged": 1401,
+      "pct": 17.7
+    },
+    "us_ofac_sdn": {
+      "persons": 7384,
+      "pep_flagged": 1394,
+      "pct": 18.88
+    },
+    "iq_aml_list": {
+      "persons": 6201,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "be_fod_sanctions": {
+      "persons": 4479,
+      "pep_flagged": 1313,
+      "pct": 29.31
+    },
+    "fr_tresor_gels_avoir": {
+      "persons": 4387,
+      "pep_flagged": 1318,
+      "pct": 30.04
+    },
+    "mc_fund_freezes": {
+      "persons": 4381,
+      "pep_flagged": 1317,
+      "pct": 30.06
+    },
+    "eu_fsf": {
+      "persons": 4319,
+      "pep_flagged": 1315,
+      "pct": 30.45
+    },
+    "pk_proscribed_persons": {
+      "persons": 4277,
+      "pep_flagged": 1,
+      "pct": 0.02
+    },
+    "gb_fcdo_sanctions": {
+      "persons": 3853,
+      "pep_flagged": 1221,
+      "pct": 31.69
+    },
+    "eu_travel_bans": {
+      "persons": 3829,
+      "pep_flagged": 1267,
+      "pct": 33.09
+    },
+    "ch_seco_sanctions": {
+      "persons": 3721,
+      "pep_flagged": 1253,
+      "pct": 33.67
+    },
+    "tw_shtc": {
+      "persons": 3473,
+      "pep_flagged": 584,
+      "pct": 16.82
+    },
+    "ca_dfatd_sema_sanctions": {
+      "persons": 3457,
+      "pep_flagged": 1330,
+      "pct": 38.47
+    },
+    "au_dfat_sanctions": {
+      "persons": 2497,
+      "pep_flagged": 1038,
+      "pct": 41.57
+    },
+    "ru_mfa_sanctions": {
+      "persons": 2163,
+      "pep_flagged": 229,
+      "pct": 10.59
+    },
+    "jp_mof_sanctions": {
+      "persons": 1970,
+      "pep_flagged": 668,
+      "pct": 33.91
+    },
+    "tr_fcib": {
+      "persons": 1959,
+      "pep_flagged": 48,
+      "pct": 2.45
+    },
+    "nz_russia_sanctions": {
+      "persons": 1352,
+      "pep_flagged": 870,
+      "pct": 64.35
+    },
+    "kg_fiu_national": {
+      "persons": 1154,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "eu_journal_sanctions": {
+      "persons": 975,
+      "pep_flagged": 221,
+      "pct": 22.67
+    },
+    "il_mod_crypto": {
+      "persons": 869,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "un_sc_sanctions": {
+      "persons": 732,
+      "pep_flagged": 71,
+      "pct": 9.7
+    },
+    "za_fic_sanctions": {
+      "persons": 730,
+      "pep_flagged": 71,
+      "pct": 9.73
+    },
+    "ua_sfms_blacklist": {
+      "persons": 723,
+      "pep_flagged": 70,
+      "pct": 9.68
+    },
+    "ar_repet": {
+      "persons": 578,
+      "pep_flagged": 43,
+      "pct": 7.44
+    },
+    "qa_nctc_sanctions": {
+      "persons": 578,
+      "pep_flagged": 47,
+      "pct": 8.13
+    },
+    "us_klepto_hr_visa": {
+      "persons": 528,
+      "pep_flagged": 66,
+      "pct": 12.5
+    },
+    "md_terror_sanctions": {
+      "persons": 512,
+      "pep_flagged": 38,
+      "pct": 7.42
+    },
+    "il_mod_terrorists": {
+      "persons": 452,
+      "pep_flagged": 31,
+      "pct": 6.86
+    },
+    "us_ddtc_debarred": {
+      "persons": 447,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "pl_mswia_sanctions": {
+      "persons": 437,
+      "pep_flagged": 142,
+      "pct": 32.49
+    },
+    "ee_international_sanctions": {
+      "persons": 433,
+      "pep_flagged": 67,
+      "pct": 15.47
+    },
+    "bg_omnio_poi": {
+      "persons": 420,
+      "pep_flagged": 19,
+      "pct": 4.52
+    },
+    "id_dttot": {
+      "persons": 416,
+      "pep_flagged": 29,
+      "pct": 6.97
+    },
+    "pl_finanse_sanctions": {
+      "persons": 392,
+      "pep_flagged": 29,
+      "pct": 7.4
+    },
+    "th_designated_person": {
+      "persons": 373,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "ir_sanctions": {
+      "persons": 331,
+      "pep_flagged": 153,
+      "pct": 46.22
+    },
+    "lt_magnitsky_amendments": {
+      "persons": 282,
+      "pep_flagged": 47,
+      "pct": 16.67
+    },
+    "ae_local_terrorists": {
+      "persons": 174,
+      "pep_flagged": 3,
+      "pct": 1.72
+    },
+    "us_special_leg": {
+      "persons": 168,
+      "pep_flagged": 14,
+      "pct": 8.33
+    },
+    "il_wmd_sanctions": {
+      "persons": 123,
+      "pep_flagged": 16,
+      "pct": 13.01
+    },
+    "cn_sanctions": {
+      "persons": 119,
+      "pep_flagged": 55,
+      "pct": 46.22
+    },
+    "nl_terrorism_list": {
+      "persons": 116,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "us_ofac_cons": {
+      "persons": 79,
+      "pep_flagged": 7,
+      "pct": 8.86
+    },
+    "in_mha_banned": {
+      "persons": 57,
+      "pep_flagged": 1,
+      "pct": 1.75
+    },
+    "my_moha_sanctions": {
+      "persons": 56,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "us_bis_denied": {
+      "persons": 54,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "lv_magnitsky_list": {
+      "persons": 49,
+      "pep_flagged": 6,
+      "pct": 12.24
+    },
+    "ro_onpcsb_sanctions": {
+      "persons": 46,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "jo_sanctions": {
+      "persons": 43,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "ng_nigsac_sanctions": {
+      "persons": 42,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "at_nbter_sanctions": {
+      "persons": 40,
+      "pep_flagged": 1,
+      "pct": 2.5
+    },
+    "az_fiu_sanctions": {
+      "persons": 36,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "sg_terrorists": {
+      "persons": 36,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "lv_fiu_sanctions": {
+      "persons": 35,
+      "pep_flagged": 13,
+      "pct": 37.14
+    },
+    "ge_ot_list": {
+      "persons": 33,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "cz_terrorists": {
+      "persons": 31,
+      "pep_flagged": 1,
+      "pct": 3.23
+    },
+    "eu_sanctions_map": {
+      "persons": 21,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "cz_national_sanctions": {
+      "persons": 20,
+      "pep_flagged": 4,
+      "pct": 20.0
+    },
+    "np_mha_sanctions": {
+      "persons": 16,
+      "pep_flagged": 3,
+      "pct": 18.75
+    },
+    "ke_frc_sanctions": {
+      "persons": 13,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "ca_facfoa": {
+      "persons": 8,
+      "pep_flagged": 1,
+      "pct": 12.5
+    },
+    "rs_apml_domestic": {
+      "persons": 7,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "lt_fiu_freezes": {
+      "persons": 6,
+      "pep_flagged": 2,
+      "pct": 33.33
+    },
+    "ps_local_freezing": {
+      "persons": 5,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "jp_meti_ru": {
+      "persons": 4,
+      "pep_flagged": 0,
+      "pct": 0.0
+    },
+    "ph_amlc_sanctions": {
+      "persons": 1,
+      "pep_flagged": 0,
+      "pct": 0.0
+    }
+  }
+}

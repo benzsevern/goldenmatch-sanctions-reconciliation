@@ -1,0 +1,72 @@
+Loading sanctioned crypto wallets from the sanctions parquet...
+  sanctioned crypto wallets (entities): 2,461
+  distinct sanctioned addresses: 1,455
+
+Locating wallet-attribution data sources...
+  found: exchange_tags.csv (5.0 KB)
+  found: ofac_crypto.csv (63.4 KB)
+  found: onchain_clusters.csv (4.7 KB)
+  normalised sanctioned addresses: 1,454
+  skipping 01_ofac.csv (sanctions-derived, tautological)
+  loading 02_etherscan_labels.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=52,773)
+  loading 03_eth_labels.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=17,495)
+  loading 04_ethereum_lists.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=717)
+  loading 05_defillama.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=3,332)
+  loading 06_sourcify.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=13,062,088)
+  loading 07_forta.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=7,480)
+  loading 08_scamsniffer.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=2,530)
+  loading 09_fbi_lazarus.csv (addr=address_raw, labels=['label', 'entity_name', 'source'], rows=33)
+  skipping 10_il_mod.csv (sanctions-derived, tautological)
+
+Total distinct attributed wallets in public dataset: 12,586,827
+
+================================================================
+SANCTIONED WALLET OVERLAP WITH PUBLIC ATTRIBUTION GRAPH
+================================================================
+  sanctioned wallets:                     1,455
+  publicly-attributed wallets in graph: 12,586,827
+  intersection (known before sanctioned):    50
+  share of sanctioned wallets that were already publicly attributed: 3.4%
+
+================================================================
+PER-LIST OVERLAP (sanctioned wallets with prior public attribution)
+================================================================
+  us_ofac_sdn                      772 sanctioned     50 already attributed (  6.5%)
+  il_mod_crypto                    685 sanctioned      0 already attributed (  0.0%)
+  jp_mof_sanctions                  26 sanctioned      9 already attributed ( 34.6%)
+  fr_tresor_gels_avoir               6 sanctioned      0 already attributed (  0.0%)
+
+  after stripping sanctions-derived labels: 50 wallets had
+    prior non-sanctions attribution out of 1,454 sanctioned
+    = 3.4% prior external attribution rate
+
+================================================================
+PRIOR-ATTRIBUTION LABELS (for sanctioned wallets that were already known)
+================================================================
+  source:etherscan-labels                                                   49
+  label:etherscan:etherscan:blocked                                         15
+  exchange_tags:exchange:OKX                                                 7
+  exchange_tags:label:otc_desk                                               7
+  exchange_tags:label:hot_wallet                                             7
+  exchange_tags:exchange:Coinbase                                            7
+  exchange_tags:label:customer_main                                          4
+  exchange_tags:exchange:KuCoin                                              4
+  exchange_tags:exchange:Bybit                                               3
+  exchange_tags:label:withdrawal                                             3
+  exchange_tags:exchange:Binance                                             2
+  label:sourcify:chain_1                                                     2
+  source:sourcify                                                            2
+  exchange_tags:label:cold_storage                                           2
+  exchange_tags:label:deposit                                                1
+  exchange_tags:exchange:Kraken                                              1
+  label:etherscan:etherscan:tornado-cash                                     1
+  entity_name:Tornado.Cash: Team 1 Vesting                                   1
+  entity_name:Ronin Bridge Exploiter                                         1
+
+Attribution source breakdown:
+  source                            51
+  exchange_tags                     48
+  label                             18
+  entity_name                        2
+
+Wrote D:\show_case\sanctions-reconciliation-demo\output\crypto_report.json

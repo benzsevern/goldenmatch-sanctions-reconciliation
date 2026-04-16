@@ -1,0 +1,92 @@
+Loading sanctioned persons...
+  sanctioned persons: 40,076
+
+Scanning peps.ftm.json for Person entities...
+  entities scanned: 1,791,470
+  Person entities: 708,385
+  with os_id: 708,385
+
+================================================================
+SANCTIONED PERSONS WHO ARE ALSO PEPs
+================================================================
+  sanctioned persons:        40,076
+  ∩ PEPs (any PEP dataset):   3,419
+  share of sanctioned persons flagged in PEPs: 8.5%
+
+================================================================
+LEADING-INDICATOR PEP DATASETS
+(counts = sanctioned persons discoverable via each PEP source)
+================================================================
+  wd_categories                             3,269  ( 95.6% of sanctioned PEPs)
+  wd_peps                                   2,441  ( 71.4% of sanctioned PEPs)
+  ann_pep_positions                         2,301  ( 67.3% of sanctioned PEPs)
+  everypolitician                             933  ( 27.3% of sanctioned PEPs)
+  us_congress                                 168  (  4.9% of sanctioned PEPs)
+  us_cia_world_leaders                        115  (  3.4% of sanctioned PEPs)
+  ge_declarations                              23  (  0.7% of sanctioned PEPs)
+  eu_meps                                      15  (  0.4% of sanctioned PEPs)
+  un_ga_protocol                               14  (  0.4% of sanctioned PEPs)
+  ve_asamblea_nacional                         13  (  0.4% of sanctioned PEPs)
+  cn_peoples_congress_wikipedia                12  (  0.4% of sanctioned PEPs)
+  de_bundestag                                 10  (  0.3% of sanctioned PEPs)
+  us_plural_legislators                         9  (  0.3% of sanctioned PEPs)
+  fr_assemblee                                  6  (  0.2% of sanctioned PEPs)
+  de_abgeordnetenwatch                          6  (  0.2% of sanctioned PEPs)
+  cu_inventario_legislatura                     6  (  0.2% of sanctioned PEPs)
+  us_plum_book                                  3  (  0.1% of sanctioned PEPs)
+  fr_maires                                     3  (  0.1% of sanctioned PEPs)
+  fr_senat                                      2  (  0.1% of sanctioned PEPs)
+  il_knesset_members                            2  (  0.1% of sanctioned PEPs)
+
+================================================================
+PEP-SCREENING COVERAGE PER SANCTIONS LIST
+(what share of each list's persons are also PEPs?)
+================================================================
+  ua_nsdc_sanctions            13,187 persons   2,155 PEP-flagged ( 16.3%)
+  us_trade_csl                  7,914 persons   1,401 PEP-flagged ( 17.7%)
+  us_ofac_sdn                   7,384 persons   1,394 PEP-flagged ( 18.9%)
+  iq_aml_list                   6,201 persons       0 PEP-flagged (  0.0%)
+  be_fod_sanctions              4,479 persons   1,313 PEP-flagged ( 29.3%)
+  fr_tresor_gels_avoir          4,387 persons   1,318 PEP-flagged ( 30.0%)
+  mc_fund_freezes               4,381 persons   1,317 PEP-flagged ( 30.1%)
+  eu_fsf                        4,319 persons   1,315 PEP-flagged ( 30.4%)
+  pk_proscribed_persons         4,277 persons       1 PEP-flagged (  0.0%)
+  gb_fcdo_sanctions             3,853 persons   1,221 PEP-flagged ( 31.7%)
+  eu_travel_bans                3,829 persons   1,267 PEP-flagged ( 33.1%)
+  ch_seco_sanctions             3,721 persons   1,253 PEP-flagged ( 33.7%)
+  tw_shtc                       3,473 persons     584 PEP-flagged ( 16.8%)
+  ca_dfatd_sema_sanctions       3,457 persons   1,330 PEP-flagged ( 38.5%)
+  au_dfat_sanctions             2,497 persons   1,038 PEP-flagged ( 41.6%)
+  ru_mfa_sanctions              2,163 persons     229 PEP-flagged ( 10.6%)
+  jp_mof_sanctions              1,970 persons     668 PEP-flagged ( 33.9%)
+  tr_fcib                       1,959 persons      48 PEP-flagged (  2.5%)
+  nz_russia_sanctions           1,352 persons     870 PEP-flagged ( 64.3%)
+  kg_fiu_national               1,154 persons       0 PEP-flagged (  0.0%)
+
+================================================================
+RUSSIA SPECIFICALLY (post-2022 designations)
+================================================================
+  ua_nsdc_sanctions: 13,187 persons, 2,155 PEP-flagged (16.3%)
+
+================================================================
+SAMPLE SANCTIONED PEPs (first 12)
+================================================================
+  Merrick Brian Garland                         |            | ds=ann_pep_positions,wd_categories,wd_peps
+  Dmitry Vladimirovich Savelyev                 | ru         | ds=ann_pep_positions,everypolitician,wd_categories
+    positions: Duma (member, 2011-2016)
+  Тарнаєв Олександр Петрович                    | ru         | ds=ann_pep_positions,everypolitician,wd_categories
+    positions: Duma (member, 2011-2016)
+  Inna Yuryevna Svyatenko                       |            | ds=ann_pep_positions,wd_categories,wd_peps
+  Hermann Eduardo ESCARRA MALAVE                |            | ds=ann_pep_positions,ve_asamblea_nacional
+  Мєткін Олександр Михайлович                   | ru         | ds=ann_pep_positions,everypolitician,wd_categories
+    positions: Duma (member, 2016-); Duma (member, 2011-2016)
+  Dmitry Yurievich Pirog                        |            | ds=ann_pep_positions,wd_categories,wd_peps
+  Andrey Vladimirovich Chernyshev               | ru         | ds=ann_pep_positions,everypolitician,wd_categories
+    positions: Duma (member, 2016-)
+  Brad Cooper                                   | us         | ds=us_plum_book
+    positions: ASSOCIATE ADMINISTRATOR SPECTRUM MANAGEMENT, DEPARTMENT OF COMMERCE
+  Русецька Маргарита Миколаївна                 |            | ds=ann_pep_positions,wd_categories
+  Шатіров Сергій Володимирович                  |            | ds=wd_categories
+  Самургашев Вартерес Вартересович              |            | ds=wd_categories
+
+Wrote D:\show_case\sanctions-reconciliation-demo\output\peps_report.json
